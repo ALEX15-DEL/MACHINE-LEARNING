@@ -1,6 +1,6 @@
 #UNDERSTAND IF STATEMENTS EASILY
 
-#A simple program that will show the type of rental house a tenant resides
+#A simple program that will show the type of rental house a tenant resides based on the rent he or she is paying
 
 #step 1 is to ask the user the amount he or she pays for rent per month
 rent = int(input('Enter the amount of rent: '))
